@@ -1,0 +1,14 @@
+{
+    "providers": [
+        {"name": "ChatGPT", "url": "https://chatgpt.com/"},
+        {"name": "Gemini", "url": "https://gemini.google.com/app"},
+        {"name": "Claude", "url": "https://claude.ai/"},
+        {"name": "Copilot", "url": "https://copilot.microsoft.com/"}
+    ],
+    "current": "ChatGPT",
+    "engine": "browser",
+    "browser_path": "",
+    "width": 460,
+    "shortcut": "Ctrl+Shift+A",
+    "card_prompt": "Explain this Anki flashcard:"
+}

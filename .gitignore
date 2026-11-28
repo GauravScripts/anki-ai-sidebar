@@ -1,0 +1,7 @@
+.idea/
+__pycache__/
+*.pyc
+*.ankiaddon
+dist/
+user_files/
+meta.json
